@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Base</title>
+</head>
+<body>
+  <!-- Fragment with parameters -->
+  <div th:fragment="parent(x, content)">
+    <h1>This is a parent fragment</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda, ad.</p>
+
+    <h1>Value of x is <span th:text="${x}"></span></h1>
+
+    <!-- Dynamic HTML block goes here -->
+    <div th:replace="${content}"></div>
+  </div>
+</body>
+</html>
+
+

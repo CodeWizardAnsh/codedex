@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>About Page</title>
+</head>
+<body>
+  <h1>This is about page</h1>
+
+  <!-- Passing a string + an HTML block -->
+  <div th:insert="~{base :: parent('10', ~{::#myContent})}"></div>
+
+  <!-- Hidden block that will be passed -->
+  <div id="myContent">
+    <p>This is dynamic content from About page</p>
+    <ul>
+      <li>Point A</li>
+      <li>Point B</li>
+    </ul>
+  </div>
+</body>
+</html>
+
+
+
+
+<!-- //above code is running twice of correct gpt code is <!DOCTYPE html> -->
+<!-- <html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>About Page</title>
+</head>
+<body>
+  <h1>This is about page</h1>
+
+  <!-- Pass dynamic content into fragment -->
+  <!-- <div th:insert="~{base :: parent('10', ~{::#myContent})}"></div> -->
+
+  <!-- Hide original content (won’t render on page) -->
+  <!-- <div id="myContent" th:remove="all">
+    <p>This is dynamic content from About page</p>
+    <ul>
+      <li>Point A</li>
+      <li>Point B</li>
+    </ul>
+  </div>
+</body>
+</html> --> -->
